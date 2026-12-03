@@ -12,9 +12,12 @@
         }
 
         else {
-            echo $i . "<br>";
+            if($i==15){
+            }
+            else {echo $i . "<br>";}
         }
     }
+    echo 23
     ?>
 </body>
 </html>
