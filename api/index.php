@@ -23,5 +23,6 @@
             $encontrados++;
         }
     }
+?>
 </body>
 </html>
