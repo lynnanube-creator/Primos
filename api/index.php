@@ -5,19 +5,23 @@
     <title>10: Números primos</title>
 </head>
 <body>
-    <?php
-    for ($i = 1; $i <= 20; $i++) {
-        if ($i % 2 == 0) {
-            
+<?php
+    $encontrados = 0;
+
+    for ($num = 2; $encontrados < 10; $num++) {
+        $esPrimo = true;
+
+        for ($i = 2; $i * $i <= $num; $i++) {
+            if ($num % $i === 0) {
+                $esPrimo = false;
+                break;
+            }
         }
 
-        else if ($i % $i == 0){
-
-        }
-        else {
-            echo $i . "<br>";
+        if ($esPrimo) {
+            echo $num . "\n";
+            $encontrados++;
         }
     }
-    ?>
 </body>
 </html>
