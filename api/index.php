@@ -6,18 +6,13 @@
 </head>
 <body>
     <?php
-    for ($i = 1; $i <= 20; $i++) {
-        if ($i % 2 == 0) {
-            
+    for ($i = 1; $i <= 30; $i++) {
+        if ($i % 2 == 0 && $i % 3 == 0 && $i % 4 == 0 && $i % 5 == 0) {
+        }
+        else {
+        echo $i . "<br>";
         }
 
-        else {
-            if($i==15){
-            }
-            else {echo $i . "<br>";}
-        }
-    }
-    echo 23
     ?>
 </body>
 </html>
